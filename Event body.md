@@ -1,0 +1,144 @@
+### Events
+
+#### ASSIGN_ORDER_STAFF
+```json
+{
+  "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### ORDER_TAKEN
+```json
+{
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### ORDER_TAKE_FAILED
+```json
+{
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### ORDER_FINISH_REQUEST
+```json
+{
+  "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "status": "SUCCESS || CANCEL"
+}
+```
+
+#### ORDER_FINISHED
+```json
+{
+  "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "status": "SUCCESS || CANCEL"
+}
+```
+
+#### WITHDRAW_REQUEST
+```json
+{
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "amount": 100
+}
+```
+
+#### WITHDRAW_SUCCESS
+```json
+{
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "amount": 100
+}
+```
+
+#### WITHDRAW_FAILED
+```json
+{
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### WITHDRAW_PAYMENT_REQUEST
+```json
+{
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "amount": 100
+}
+```
+
+#### ORDER_CREATE_REQUEST
+```json
+{
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "address": "full address"
+}
+```
+
+#### BILL_CREATE_REQUEST
+```json
+{
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "amount": 100
+}
+```
+
+#### BILL_CREATION_FAILED
+```json
+{
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### BILL_CREATED
+```json
+{
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "receiptUrl": "https://example.com/receipts/a7c8eac1-1f53-4c91-b88c-f134f0d571d6"
+}
+```
+
+#### BILL_VALIDATION
+```json
+{
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "TODO": "TODO"
+}
+```
+
+#### PAYMENT_VALID
+```json
+{
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### PAYMENT_INVALID
+```json
+{
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### ORDER_STAFF_REQUEST
+```json
+{
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### ORDER_CREATION_FAILED
+```json
+{
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+
