@@ -84,7 +84,7 @@
 #### BILL_CREATE_REQUEST
 ```json
 {
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "amount": 100
 }
 ```
@@ -92,14 +92,14 @@
 #### BILL_CREATION_FAILED
 ```json
 {
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434"
 }
 ```
 
 #### BILL_CREATED
 ```json
 {
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "receiptUrl": "https://example.com/receipts/a7c8eac1-1f53-4c91-b88c-f134f0d571d6"
 }
 ```
@@ -107,7 +107,7 @@
 #### BILL_VALIDATION
 ```json
 {
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "TODO": "TODO"
 }
 ```
@@ -115,14 +115,14 @@
 #### PAYMENT_VALID
 ```json
 {
-  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434"
 }
 ```
 
 #### PAYMENT_INVALID
 ```json
 {
-  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434"
 }
 ```
 
