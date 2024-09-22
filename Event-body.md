@@ -3,6 +3,7 @@
 #### ASSIGN_ORDER_STAFF
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
@@ -11,6 +12,7 @@
 #### ORDER_TAKEN
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
@@ -18,6 +20,7 @@
 #### ORDER_TAKE_FAILED
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
@@ -25,6 +28,7 @@
 #### ORDER_FINISH_REQUEST
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
@@ -35,6 +39,7 @@
 #### ORDER_FINISHED
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
@@ -46,6 +51,7 @@
 #### WITHDRAW_REQUEST
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
@@ -54,6 +60,7 @@
 #### WITHDRAW_SUCCESS
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
@@ -62,6 +69,7 @@
 #### WITHDRAW_FAILED
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
@@ -69,6 +77,7 @@
 #### WITHDRAW_PAYMENT_REQUEST
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
@@ -77,8 +86,9 @@
 #### ORDER_CREATE_REQUEST
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "serviceIds": ["5432fb26-7a1b-40ec-9596-abc718d434", "5432fb26-7a1b-40ec-9596-abc718d435"]
+  "serviceIds": ["5432fb26-7a1b-40ec-9596-abc718d434", "5432fb26-7a1b-40ec-9596-abc718d435"],
   "address": "full address"
 }
 ```
@@ -131,6 +141,7 @@
 #### ORDER_STAFF_REQUEST
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
@@ -138,9 +149,8 @@
 #### ORDER_CREATION_FAILED
 ```json
 {
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "orderId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
-
-
