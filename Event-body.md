@@ -97,6 +97,7 @@
 ```json
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
 ```
@@ -113,14 +114,6 @@
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "receiptUrl": "https://example.com/receipts/a7c8eac1-1f53-4c91-b88c-f134f0d571d6"
-}
-```
-
-#### BILL_VALIDATION
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
-  "TODO": "TODO"
 }
 ```
 
