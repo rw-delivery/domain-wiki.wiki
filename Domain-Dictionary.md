@@ -22,3 +22,12 @@
 - Pending
 - Completed
 - Canceled
+
+#### ConfirmationStatus
+- Initialized
+- ProfileVerification
+- AgreementSigning
+- AgreementVerification
+- ProfileConfirmed
+- ProfileRejected 
+
