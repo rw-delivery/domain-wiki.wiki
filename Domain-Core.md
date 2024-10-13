@@ -203,13 +203,17 @@ The `Client` entity is representing all personal information about client.
 The `Staff` entity is representing all personal information about Staff.
 
 - **id** (Uuid, Primary Key): Unique identifier for the staff.
-- **fullName** (String, Required): Surname, name and last name - all whitespaced.
+- **name** (String, Required): Staff real name.
+- **surname** (String, Required): Staff real surname.
+- **lastName** (String): Staff real last name.
 - **email** (String, Unique, Required): Staff's e-mail.
 - **phoneNumber** (String, Unique, Required): Staff's phone number.
 - **city** (String, Required): Staff's location.
-- **isConfirmed** (Boolean, Required); Is staff has sufficient data and passed moderation.
-- **passportId** (Uuid, Unique, Required): Unique passport image identifier.
-- **agreementId** (Uuid, Unique): Unique agreement image identifier.
+- **status** (ConfirmationStatus, Required); Staff confirmation status.
+- **passportFileName** (string, Unique): Unique passport image file path.
+- **blankAgreementFileName** (string, Unique): Unique personal blank agreement file path.
+- **signedAgreementFileName** (string, Unique): Unique personal signed agreement file path.
+- **rejectedAt** (DateTime): The date and time the staff account was rejected.
 - **confirmedAt** (DateTime): The date and time the staff account was confirmed.
 - **createdAt** (DateTime, Required): The date and time the staff record was created.
 - **updatedAt** (DateTime, Required): The date and time the staff record was last somehow updated.
@@ -223,11 +227,32 @@ The `Staff` entity is representing all personal information about Staff.
   "email": "example@example.com",
   "phoneNumber": "+7234567890",
   "city": "Kazan",
-  "isConfirmed": true,
-  "passportId": "ccecd7ba-5d38-4bd4-aba9-9fbc4ca8246d",
-  "agreementId": "db7e723a-64ea-48bf-87af-b47afd234cfe",
+  "status": Confirmed,
+  "passportFileName": "ccecd7ba-5d38-4bd4-aba9-9fbc4ca8246d.pdf",
+  "blankAgreementFileName": "db7e723a-64ea-48bf-87af-b47afd234cfe.pdf",
+  "signedAgreementFileName": "db7e723a-64ea-48bf-87af-b47afd234cfe.pdf",
+  "rejectedAt": null,
   "confirmedAt": "2023-06-21T12:34:56Z",
   "createdAt": "2023-06-21T12:34:56Z",
   "updatedAt": "2023-07-21T12:34:56Z"
 }
 ```
+
+#### Address
+
+The `Address` entity is representing clients' addresses.
+
+**Fields**
+
+- **id** (Uuid, Primary Key): Unique identifier for the address.
+- **clientId** (Uuid, Required): Binded client entity.
+- **postalIndex** (String, Required).
+- **region** (String, Required): Federal region.
+- **city** (String, Required).
+- **district** (String).
+- **street** (String, Required).
+- **houseId** (String, Required): House identifier.
+- **entranceId** (String): Entrance identifier.
+- **floorId** (String): Floor identifier.
+- **flatId** (String): Flat identifier.
+- **result** (String, Required): String-composed full address.
