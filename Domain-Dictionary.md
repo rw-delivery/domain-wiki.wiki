@@ -7,12 +7,6 @@
 - Finished
 - Cancelled
 
-#### OrderStatus
-- Created
-- Processing
-- Finished
-- Cancelled
-
 #### Currency
 - RUB
 - USD
