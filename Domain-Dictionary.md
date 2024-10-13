@@ -1,7 +1,11 @@
 ### Enums
 
-#### OrderType
-- Trash
+#### OrderStatus
+- Created
+- Purchased
+- Processing
+- Finished
+- Cancelled
 
 #### OrderStatus
 - Created
