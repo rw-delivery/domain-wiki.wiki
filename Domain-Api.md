@@ -145,6 +145,11 @@
 }
 ```
 
+#### POST `users/upload-staff-passport` uploads the staff agreement.
+
+**Permitted Roles**
+- **staff**
+
 **Server Validation Rules**
 
 - **passport** - Required file upload. Acceptable formats: .pdf, .jpg, .jpeg, .png. File size must not exceed 15 MB.
