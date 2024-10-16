@@ -3,7 +3,7 @@
 #### ASSIGN_ORDER_STAFF
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
@@ -12,7 +12,7 @@
 #### ORDER_TAKEN
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
@@ -20,7 +20,7 @@
 #### ORDER_TAKE_FAILED
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
@@ -28,7 +28,7 @@
 #### ORDER_FINISH_REQUEST
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
@@ -39,11 +39,11 @@
 #### ORDER_FINISHED
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "status": "SUCCESS || CANCEL",
+  "status": "SUCCESS || CANCEL", // TODO убрать? Есть эвент отдельный эвент ORDER_CANCELLED
   "amount": 100
 }
 ```
@@ -51,16 +51,16 @@
 #### WITHDRAW_REQUEST
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
 ```
 
-#### WITHDRAW_SUCCESS
+#### WITHDRAW_CREATED
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из WITHDRAW_REQUEST.requestId
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
@@ -69,7 +69,7 @@
 #### WITHDRAW_FAILED
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из WITHDRAW_REQUEST.requestId
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
