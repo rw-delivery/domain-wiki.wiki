@@ -147,3 +147,22 @@
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
+
+#### ORDER_CANCELLATION_REQUEST
+```json
+{
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
+#### ORDER_CANCELLED
+```json
+{
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d436",
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "staffId": "5432fb20-7a1b-40ec-9596-abc718d439",
+  "paymentId": "5432fb22-7a1b-40ec-9596-abc718d431", // достать из order.PaymentRequestId, может быть null
+}
+```
