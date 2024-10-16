@@ -35,6 +35,32 @@
 }
 ```
 
+
+#### POST `users/update-client` updates domain client entity.
+
+**Permitted Roles**
+- **client**
+
+**Server Validation Rules**
+- **phoneNumber** - Nullable, Russian phone number format (+7XXXXXXXXXX or 8XXXXXXXXXX).
+- **address** - Nullable, must start with a capital letter, no special symbols except hyphen.
+
+**Body**
+
+```json
+{
+  "phoneNumber": "+79999999999",
+  "address": "г Москва, ул Ленина, д 1, кв 32",
+}
+```
+**Response**
+
+```json
+{
+  "success": true
+}
+```
+
 #### POST `users/create-staff` creates domain staff entity.
 
 **Permitted Roles**
@@ -61,6 +87,39 @@
   "phoneNumber": "+79999999999",
   "city": "Moscow",
   "creationTimestamp": 0
+}
+```
+
+**Response**
+
+```json
+{
+  "success": true
+}
+```
+
+#### POST `users/update-staff` updates domain staff entity.
+
+**Permitted Roles**
+- **staff**
+
+**Server Validation Rules**
+
+- **name** - Nullable, Must start with a capital letter, no special symbols except hyphen.
+- **surname** - Nullable, must start with a capital letter, no special symbols except hyphen.
+- **lastName** - Nullable, must start with a capital letter, no special symbols except hyphen.
+- **phoneNumber** - Nullable, Russian (+7 or 8) form validation.
+- **city** - Nullable, must start with a capital letter, no special symbols except hyphen.
+
+**Body**
+
+```json
+{
+  "name": "John",
+  "surname": null,
+  "lastName": "Smith",
+  "phoneNumber": "+79999999999",
+  "city": null,
 }
 ```
 
