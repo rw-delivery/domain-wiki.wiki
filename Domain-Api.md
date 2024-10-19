@@ -1,3 +1,42 @@
+## Notifications Microservice
+
+### The `Notifications Microservice` is responsible for sending server responses to client.
+
+#### WS `/notifications` sends server responses to target users via opened connection.
+
+**Permitted Roles**
+- **client**
+- **staff**
+
+**Nofication**
+```json
+{
+  "type": 1,
+  "target": "ReceiveNotification",
+  "arguments": [
+    {
+      "message": "Заказ успешно выполнен",
+      "status": 0,
+      "eventBody": {
+        "status": null,
+        "requestId": "53c8bc43-1a43-4842-b617-72b30c0cf531",
+        "orderId": "7fc8bcf7-9f43-4842-b617-72b30c0cf531",
+        "clientId": "cfaed6dc-298f-416f-92db-744178ec43da",
+        "staffId": "4bd064b4-096d-4d54-b909-c3d1fd0d5c7b",
+        "amount": 0
+      },
+      "timestamp": "2024-10-19T12:49:06.39525Z"
+    }
+  ]
+}
+```
+
+**Response body description**
+- **message** - humanized message of notification.
+- **status** - (enum NotificationStatus) status of notification (Success, Warning, Error).
+- **eventBody** - metadata from event.
+- **timestamp** - UTC-formatted of the event occurance.
+
 ## Users Microservice
 
 ### The `Users Microservice` is responsible for managing users business data.
