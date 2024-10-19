@@ -1,5 +1,10 @@
 ### Enums
 
+#### NotificationStatus
+- Success
+- Warning
+- Error
+
 #### OrderStatus
 - Created
 - Purchased
