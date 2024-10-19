@@ -8,7 +8,7 @@
 - **client**
 - **staff**
 
-**Nofication**
+**Notification**
 ```json
 {
   "type": 1,
