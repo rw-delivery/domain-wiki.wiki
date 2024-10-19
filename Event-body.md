@@ -121,6 +121,7 @@
 ```json
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434" // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
 
@@ -128,6 +129,7 @@
 ```json
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434" // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
 }
 ```
 
