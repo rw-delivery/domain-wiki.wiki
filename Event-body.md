@@ -168,3 +168,21 @@
   "paymentId": "5432fb22-7a1b-40ec-9596-abc718d431"
 }
 ```
+
+#### BILL_REFUND_REQUEST
+```json
+{
+  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
+  "paymentId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0"
+}
+```
+
+#### UPDATE_BALANCE
+```json
+{
+  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
+  "staffId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0",
+  "amount": 255.43,
+  "type": "Withdrawal"
+}
+```
