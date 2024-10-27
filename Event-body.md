@@ -61,7 +61,8 @@
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "amount": 100
+  "amount": 100,
+  "invoice": "https://example.com/invoice"
 }
 ```
 
@@ -82,10 +83,10 @@
 }
 ```
 
-#### WITHDRAW_PAYMENT_REQUEST
+#### WITHDRAW_CANCEL_REQUEST
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из WITHDRAW_REQUEST.requestId
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
