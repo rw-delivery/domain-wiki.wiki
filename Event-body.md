@@ -56,13 +56,25 @@
 }
 ```
 
-#### WITHDRAW_REQUEST
+#### BALANCE_CREATE_TRANSACTION
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
-  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "amount": 100,
-  "invoice": "https://example.com/invoice"
+  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
+  "staffId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0",
+  "amount": 255.43,
+  "type": "Withdrawal",
+  "metadata": { // может быть null
+    "someField": "someValue"
+  }
+}
+```
+
+#### BALANCE_UPDATE_TRANSACTION
+```json
+{
+  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
+  "transactionId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0",
+  "status": "Confirmed"
 }
 ```
 
@@ -80,13 +92,6 @@
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из WITHDRAW_REQUEST.requestId
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
-}
-```
-
-#### WITHDRAW_CANCEL_REQUEST
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434" // chained: точная копия UUID из WITHDRAW_REQUEST.requestId
 }
 ```
 
@@ -183,15 +188,5 @@
 {
   "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
   "paymentId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0"
-}
-```
-
-#### UPDATE_BALANCE
-```json
-{
-  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
-  "staffId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0",
-  "amount": 255.43,
-  "type": "Withdrawal"
 }
 ```
