@@ -78,20 +78,24 @@
 }
 ```
 
-#### WITHDRAW_CREATED
+#### BALANCE_TRANSACTION_CREATED
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из WITHDRAW_REQUEST.requestId
-  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "amount": 100
+  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
+  "staffId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0",
+  "amount": 100,
+  "type": "Withdrawal",
+  "status": "Processing"
 }
 ```
 
-#### WITHDRAW_FAILED
+#### BALANCE_TRANSACTION_FAILED
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из WITHDRAW_REQUEST.requestId
-  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
+  "staffId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0",
+  "amount": 100,
+  "type": "Withdrawal"
 }
 ```
 
