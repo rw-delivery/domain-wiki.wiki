@@ -23,7 +23,9 @@
 ```json
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
-  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d411",
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d455"
 }
 ```
 
