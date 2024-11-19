@@ -19,16 +19,6 @@
 }
 ```
 
-#### ORDER_TAKEN
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
-  "orderId": "5432fb26-7a1b-40ec-9596-abc718d411",
-  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d455"
-}
-```
-
 #### ORDER_TAKE_FAILED
 ```json
 {
@@ -44,17 +34,6 @@
   "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
-}
-```
-
-#### ORDER_FINISHED
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
-  "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "amount": 100
 }
 ```
 
@@ -153,32 +132,6 @@
 }
 ```
 
-#### ORDER_STAFF_REQUEST
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
-  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433"
-}
-```
-
-#### ORDER_CREATION_FAILED
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
-  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
-}
-```
-
-#### ORDER_CREATION_SUCCESS
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
-  "orderId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
-}
-```
-
 #### ORDER_CANCELLATION_REQUEST
 ```json
 {
@@ -189,21 +142,21 @@
 }
 ```
 
-#### ORDER_CANCELLED
-```json
-{
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
-  "orderId": "5432fb26-7a1b-40ec-9596-abc718d436",
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "staffId": "5432fb20-7a1b-40ec-9596-abc718d439",
-  "paymentId": "5432fb22-7a1b-40ec-9596-abc718d431"
-}
-```
-
 #### BILL_REFUND_REQUEST
 ```json
 {
   "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
   "paymentId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0"
+}
+```
+
+#### ORDER_STATUS_UPDATED
+```json
+{
+  "requestId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb1", // уникальный UUID
+  "orderId": "5432fb26-7a1b-40ec-9596-abc718d435",
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "staffId": "4fadc0f6-427b-4d74-a8de-f0fc80016cb0",
+  "status": "Cancelled"
 }
 ```
