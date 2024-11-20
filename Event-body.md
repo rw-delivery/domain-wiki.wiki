@@ -138,7 +138,7 @@
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
   "staffId": "5432fb26-7a1b-40ec-9596-abc718d444",
   "orderId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "role": "Client"
+  "isSupport": true
 }
 ```
 
