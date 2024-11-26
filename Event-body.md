@@ -93,7 +93,7 @@
 #### BILL_CREATE_REQUEST
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434",
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // Это paymentId сохраняемый в БД orders, его нужно помнить. Используется для BILL_REFUND_REQUEST.paymentId
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
