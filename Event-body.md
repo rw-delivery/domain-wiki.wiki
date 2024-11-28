@@ -10,6 +10,15 @@
 
 ### Эвенты
 
+#### ORDER_START_PROCESSING_REQUEST
+```json
+{
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
+  "orderId": "42685b26-7a1b-40ec-9596-1dc71378d431",
+  "staffId": "5432fb26-7a1b-40ec-9596-abc718d433"
+}
+```
+
 #### ASSIGN_ORDER_STAFF
 ```json
 {
