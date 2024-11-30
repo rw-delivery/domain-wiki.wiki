@@ -104,6 +104,7 @@
 ```json
 {
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // Это paymentId сохраняемый в БД orders, его нужно помнить. Используется для BILL_REFUND_REQUEST.paymentId
+  "paymentId": "5432fb26-7a1b-40ec-9596-abc718d411",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "amount": 100
 }
@@ -112,8 +113,8 @@
 #### BILL_CREATION_FAILED
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434" // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
+  "paymentId": "5432fb26-7a1b-40ec-9596-abc718d411"
 }
 ```
 
@@ -129,16 +130,16 @@
 #### PAYMENT_VALID
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434" // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
+  "paymentId": "5432fb26-7a1b-40ec-9596-abc718d411"
 }
 ```
 
 #### PAYMENT_INVALID
 ```json
 {
-  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434" // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
-  "clientId": "5432fb26-7a1b-40ec-9596-abc718d433"
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // chained: точная копия UUID из BILL_CREATE_REQUEST.requestId
+   "paymentId": "5432fb26-7a1b-40ec-9596-abc718d411"
 }
 ```
 
