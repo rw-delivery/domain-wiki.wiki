@@ -10,6 +10,18 @@
 
 ### Эвенты
 
+#### CREATE_SERVICE_REQUEST
+```json
+{
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d435", // уникальный UUID
+  "clientId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
+  "serviceName": "some service name",
+  "serviceDetails": "some service details" || null,
+  "amount": "100.5",
+  "currency":"Rub" || "Usd"
+}
+```
+
 #### ORDER_START_PROCESSING_REQUEST
 ```json
 {
