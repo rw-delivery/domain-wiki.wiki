@@ -13,8 +13,8 @@
 - Cancelled
 
 #### Currency
-- RUB
-- USD
+- Rub
+- Usd
 
 #### TransactionType
 - Withdrawal
