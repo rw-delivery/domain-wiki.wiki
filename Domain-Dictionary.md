@@ -34,3 +34,6 @@
 - ProfileConfirmed
 - ProfileRejected 
 
+#### ServiceValidationStatus
+- Accepted
+- Rejected
