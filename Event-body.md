@@ -9,6 +9,14 @@
     * [название-микросервиса]-[название топика]-producer-[версия API]
 
 ### Эвенты
+#### VALIDATE_SERVICE_REQUEST
+```json
+{
+  "requestId": "5432fb26-7a1b-40ec-9596-abc718d435", // уникальный UUID
+  "serviceTemplateId": "5432fb26-7a1b-40ec-9596-abc718d436", // уникальный UUID
+  "validationStatus": "Accepted" || "Rejected",
+}
+```
 
 #### CREATE_SERVICE_REQUEST
 ```json
