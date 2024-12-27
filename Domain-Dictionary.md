@@ -1,5 +1,10 @@
 ### Enums
 
+#### ServiceType
+- Routine
+- Complex
+- Custom
+
 #### NotificationStatus
 - Success
 - Warning
