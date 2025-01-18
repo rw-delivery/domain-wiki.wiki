@@ -1,4 +1,5 @@
 ### Enums
+
 #### Rating
 - VeryPoor
 - Poor
