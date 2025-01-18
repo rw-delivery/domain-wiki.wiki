@@ -1,5 +1,10 @@
 ### Enums
-
+#### Rating
+- VeryPoor
+- Poor
+- Average
+- Good
+- Excellent
 #### ServiceType
 - Routine
 - Complex
