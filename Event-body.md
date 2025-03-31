@@ -146,7 +146,20 @@
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // Это paymentId сохраняемый в БД orders, его нужно помнить. Используется для BILL_REFUND_REQUEST.paymentId
   "paymentId": "5432fb26-7a1b-40ec-9596-abc718d411",
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
-  "amount": 100
+  "amount": 500,
+  "clientEmail": "example@example.com", // Почта клиента
+  "items": [
+    {
+      "description": "Вынос бытового мусора", // Название услуги
+      "quantity": 1.000 // Кол-во плавающее число
+      "amount": 250.00 // Стоимость плавающее число
+    },
+    {
+      "description": "Вынос строительного мусора", // Название услуги
+      "quantity": 1.000 // Кол-во плавающее число
+      "amount": 500.00 // Стоимость плавающее число
+    }
+  ]
 }
 ```
 
