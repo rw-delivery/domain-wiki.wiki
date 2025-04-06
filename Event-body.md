@@ -136,7 +136,8 @@
   "requestId": "5432fb26-7a1b-40ec-9596-abc718d434", // уникальный UUID
   "clientId": "5432fb26-7a1b-40ec-9596-abc718d433",
   "serviceIds": ["5432fb26-7a1b-40ec-9596-abc718d434", "5432fb26-7a1b-40ec-9596-abc718d435"],
-  "address": "full address"
+  "address": "full address",
+  "email": "example@example.com"
 }
 ```
 
